@@ -1,0 +1,138 @@
+<!-- <header></header>
+<nav></nav>
+<main></main>
+<footer></footer> -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Linked in clone</title>
+    <!-- <link rel="stylesheet" href="index.css"
+      -->
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      /* Body */
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        /* background-color: #f3f2ef; */
+        color: #1d2226;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        background-color: lightblue;
+      }
+
+      /* Navigation */
+      nav {
+        background: #ffffff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 35px;
+        padding: 18px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        position: sticky;
+        top: 0;
+      }
+
+      nav li {
+        list-style: none;
+        cursor: pointer;
+        font-weight: 600;
+        color: #666;
+        transition: all 0.3s ease;
+      }
+
+      nav li:hover {
+        color: #0a66c2;
+        transform: translateY(-2px);
+      }
+
+      /* Main Section */
+      main {
+        width: 90%;
+        max-width: 900px;
+        margin: 50px auto;
+        background: white;
+        padding: 40px;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+      }
+
+      main h1 {
+        color: #0a66c2;
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+      }
+
+      main p {
+        font-size: 1.1rem;
+        line-height: 1.8;
+        color: #555;
+      }
+
+      /* Footer */
+      footer {
+        margin-top: auto;
+        background: #ffffff;
+        text-align: center;
+        padding: 20px;
+        color: #666;
+        box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.05);
+      }
+
+      /* Responsive Design */
+      @media (max-width: 768px) {
+        navbar {
+          flex-wrap: wrap;
+          gap: 15px;
+        }
+
+        main {
+          margin: 25px auto;
+          padding: 25px;
+        }
+
+        main h1 {
+          font-size: 2rem;
+        }
+
+        main p {
+          font-size: 1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <li>Home</li>
+      <li>My Networks</li>
+      <li>Jobs</li>
+      <li>Messaging</li>
+      <li>Notification</li>
+      <li>Me</li>
+    </nav>
+    <main>
+      <h1>Linked in clone</h1>
+      <p>
+        This is a simple LinkedIn clone built using HTML and CSS. It includes
+        basic features such as a navigation bar, user profile, and job listings.
+        The design is responsive and can be viewed on different devices.
+      </p>
+    </main>
+    <footer>
+      <p>&copy; 2023 LinkedIn Clone. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
+
+<script>
+  document.getElementById("count").innerText = 8;
+   document.getElementById("count").innerText = 9;
+</script>
