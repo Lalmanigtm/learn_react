@@ -1,3 +1,5 @@
 1. Why we need import and export in react ? 
 2. Practicaally try to understand import and export in react. with example.
 3. Understand Default export and default import import with real code example. [NOTE: tell this point Always have only one default export.]
+4. also understand name import and exporty, its writing techniques..
+5. Understand Mixed type of import and export...
